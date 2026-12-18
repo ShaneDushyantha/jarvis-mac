@@ -26,7 +26,7 @@ This code applies in all community spaces: the repository, issues, pull requests
 
 ## Reporting
 
-If someone's behaviour worries you, contact the maintainer, Shane D., at **CONTACT_EMAIL_TO_BE_ADDED**. Every report is reviewed promptly and fairly, and the reporter's privacy is respected.
+If someone's behaviour worries you, contact the maintainer, Shane D., at **[i.shanu12@gmail.com](mailto:i.shanu12@gmail.com)**. Every report is reviewed promptly and fairly, and the reporter's privacy is respected.
 
 ## Enforcement
 
