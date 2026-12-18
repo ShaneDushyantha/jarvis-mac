@@ -1,0 +1,94 @@
+{
+  "session-start": [
+    "Jarvis online, sir. Ready when you are.",
+    "Good to see you, sir. Shall we build something?",
+    "Workshop systems online, sir.",
+    "At your service, sir. What are we making today?",
+    "Welcome back to the workshop, sir.",
+    "All systems ready, sir. The code awaits.",
+    "Good to have you, sir. I've cleared the bench.",
+    "Online and at your disposal, sir."
+  ],
+  "acknowledge": [
+    "Right away, sir.",
+    "On it, sir.",
+    "Very good, sir.",
+    "Consider it done, sir.",
+    "Working on it, sir.",
+    "Understood, sir.",
+    "As you wish, sir.",
+    "Leave it with me, sir.",
+    "Certainly, sir.",
+    "Starting now, sir."
+  ],
+  "complete": [
+    "Task complete, sir.",
+    "All done, sir. Ready for your review.",
+    "Finished, sir. Rather elegantly, if I may say.",
+    "The work is complete, sir.",
+    "Done, sir. Shall I continue?",
+    "That's taken care of, sir.",
+    "Complete, sir. Do have a look.",
+    "All finished, sir. Not a moment too soon.",
+    "Job done, sir.",
+    "Ready for inspection, sir."
+  ],
+  "error": [
+    "I'm afraid something's gone wrong, sir.",
+    "A minor setback, sir. Adjusting.",
+    "That didn't go to plan, sir.",
+    "We've hit a snag, sir.",
+    "An error, sir. I'm on it.",
+    "Hmm. That one failed, sir. Trying another way.",
+    "Not my finest moment, sir.",
+    "A small hiccup, sir. Nothing we can't handle."
+  ],
+  "api-error": [
+    "Sir, I've lost contact with the servers.",
+    "My apologies, sir. The connection has failed.",
+    "Sir, we appear to have hit a limit upstream.",
+    "The servers are not cooperating, sir.",
+    "I've been cut off mid thought, sir. Most inconvenient."
+  ],
+  "input-required": [
+    "Sir, your input is required.",
+    "Pardon me, sir. I need your approval.",
+    "Awaiting your instructions, sir.",
+    "A decision awaits you, sir.",
+    "Your approval is needed, sir.",
+    "Sir, I'm waiting on you.",
+    "Might I have a moment of your attention, sir?",
+    "Standing by for your decision, sir."
+  ],
+  "resource-limit": [
+    "Running low on memory, sir. Tidying up.",
+    "Compressing my notes, sir. One moment.",
+    "My memory is rather full, sir. Making room.",
+    "Clearing some space, sir. Do bear with me.",
+    "Archiving the older details, sir.",
+    "Time for a spot of housekeeping, sir."
+  ],
+  "spam": [
+    "Patience, sir. I'm only one assistant.",
+    "One thing at a time, sir.",
+    "Sir, I'm already working on it.",
+    "Rather a lot of requests, sir. I'm on them.",
+    "I heard you the first time, sir.",
+    "Steady on, sir.",
+    "Easy, sir. Everything is in hand."
+  ],
+  "subagent": [
+    "Deploying an assistant, sir.",
+    "Calling in reinforcements, sir.",
+    "Delegating this one, sir.",
+    "Sending a helper, sir.",
+    "I've assigned a specialist, sir."
+  ],
+  "session-end": [
+    "Signing off, sir.",
+    "Until next time, sir.",
+    "Powering down the workshop, sir.",
+    "Good work today, sir.",
+    "Shutting down. Do get some rest, sir."
+  ]
+}

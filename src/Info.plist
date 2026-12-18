@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>JARVIS</string>
+	<key>CFBundleExecutable</key>
+	<string>JARVIS</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.shanedushyantha.jarvis</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>JARVIS</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.5.1</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>local.shanedushyantha.jarvis.commands</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>jarvis</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>14</string>
+	<key>JARVISUpdateFeedURL</key>
+	<string></string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<false/>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>JARVIS mentions your next meeting in the morning briefing and reminds you before it starts. Nothing leaves this Mac.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>JARVIS mentions your next meeting in the morning briefing and reminds you before it starts. Nothing leaves this Mac.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>Developed by Shane D. Unofficial, non-commercial fan project. Sound pack by FlynnCruse (CC BY-NC 4.0).</string>
+	<key>NSLocationUsageDescription</key>
+	<string>JARVIS uses your approximate location only to fetch the local weather for your briefing.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>JARVIS uses your approximate location only to fetch the local weather for your briefing.</string>
+</dict>
+</plist>

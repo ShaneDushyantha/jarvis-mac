@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03111f">
+  <meta name="description" content="J.A.R.V.I.S. for Mac — a free, private, voice-first macOS companion by Shane D. Offline voice, intelligent briefings, a holographic dashboard, Claude Code and Codex integration.">
+  <meta property="og:title" content="J.A.R.V.I.S. for Mac">
+  <meta property="og:description" content="Your Mac. Briefed, connected and ready. Free, private and built to live on your machine.">
+  <meta property="og:image" content="assets/wallpaper.png">
+  <meta property="og:type" content="website">
+  <title>J.A.R.V.I.S. for Mac — Developed by Shane D.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="boot-sequence" id="boot-sequence" aria-hidden="true">
+    <div class="boot-core"><i></i><b>J</b></div>
+    <p>INITIALIZING J.A.R.V.I.S.</p>
+    <div class="boot-log"><span>VOICE CORE</span><span>PRIVACY SHIELD</span><span>MAC SYSTEM LINK</span></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><i></i></div>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <div class="scanline" aria-hidden="true"></div>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="JARVIS home">
+      <span class="brand-mark"><i></i><b></b></span>
+      <span>J.A.R.V.I.S.</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#capabilities">Capabilities</a>
+      <a href="#interface">Interface</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Install</a>
+    </nav>
+    <a class="nav-download" href="https://github.com/ShaneDushyantha/jarvis-mac/releases/latest/download/JARVIS-3.5.1.dmg">Download <span>3.5</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span> macOS system online</div>
+        <h1 id="hero-title">Your Mac.<br><em>Briefed, connected, ready.</em></h1>
+        <p class="hero-lede">A private, voice-first companion for macOS that greets you, briefs you, watches the systems that matter and gives your coding agents a voice.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/ShaneDushyantha/jarvis-mac/releases/latest/download/JARVIS-3.5.1.dmg">Download for Mac</a>
+          <button class="button ghost" id="voice-demo" type="button"><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span class="voice-label">Hear JARVIS</span></button>
+        </div>
+        <div class="requirements">
+          <span>Version 3.5.1</span><span>Apple silicon</span><span>macOS 14+</span><span>371 MB</span>
+        </div>
+        <div class="hero-telemetry" aria-hidden="true">
+          <span><b data-count="14">0</b><small>LOCAL MODULES</small></span>
+          <span><b data-count="66">0</b><small>VOICE EVENTS</small></span>
+          <span><b data-count="0">0</b><small>CLOUD DEPENDENCIES</small></span>
+        </div>
+      </div>
+
+      <div class="hero-reactor reveal" aria-label="Animated JARVIS reactor visualization">
+        <div class="reactor-halo"></div>
+        <div class="reactor-orbit orbit-a"><i></i></div>
+        <div class="reactor-orbit orbit-b"><i></i></div>
+        <div class="reactor-outer"><div class="ticks"></div></div>
+        <div class="reactor-mid"></div>
+        <div class="reactor-core">
+          <div class="core-grid"></div>
+          <span>J</span>
+          <small>ONLINE</small>
+        </div>
+        <div class="reactor-readout readout-a"><b>VOICE</b><span>LOCAL / READY</span></div>
+        <div class="reactor-readout readout-b"><b>PRIVACY</b><span>MIC / DISABLED</span></div>
+        <div class="reactor-readout readout-c"><b>LINKS</b><span>CLAUDE + CODEX</span></div>
+      </div>
+    </section>
+
+    <section class="system-strip" aria-label="System properties">
+      <div><span>01</span><strong>Entirely local voice</strong><small>Kokoro runs inside the app</small></div>
+      <div><span>02</span><strong>No microphone</strong><small>It never records or listens</small></div>
+      <div><span>03</span><strong>No subscription</strong><small>Free personal fan project</small></div>
+      <div><span>04</span><strong>One simple install</strong><small>No Terminal or Homebrew</small></div>
+    </section>
+
+    <div class="signal-ticker" aria-hidden="true">
+      <div><span>SYSTEM ONLINE</span><i></i><span>VOICE CORE LOCAL</span><i></i><span>MICROPHONE DISABLED</span><i></i><span>CLAUDE LINKED</span><i></i><span>CODEX LINKED</span><i></i><span>NO TELEMETRY</span><i></i><span>SYSTEM ONLINE</span><i></i><span>VOICE CORE LOCAL</span><i></i><span>MICROPHONE DISABLED</span><i></i><span>CLAUDE LINKED</span><i></i><span>CODEX LINKED</span><i></i><span>NO TELEMETRY</span></div>
+    </div>
+
+    <section class="section intro" id="capabilities">
+      <div class="section-kicker">A presence, not another app</div>
+      <div class="intro-grid">
+        <h2>JARVIS notices the moments that deserve your attention.</h2>
+        <p>Unlock your Mac to a contextual greeting. Ask for the time, weather, battery or a full status report. Receive a morning briefing before work, a reminder before your next meeting, and a calm spoken signal when Claude Code or Codex needs you.</p>
+      </div>
+    </section>
+
+    <section class="live-console section-tight reveal" aria-label="Interactive JARVIS command demonstration">
+      <div class="console-top"><span>JARVIS / DIRECTIVE CONSOLE</span><b>LOCAL SESSION · ENCRYPTED</b></div>
+      <div class="console-grid">
+        <div class="console-copy">
+          <div class="section-kicker">Try the intelligence layer</div>
+          <h2>Issue a directive.</h2>
+          <p>Choose a command to see how JARVIS turns small moments into useful, spoken context.</p>
+          <div class="command-pills" role="group" aria-label="Example commands">
+            <button class="active" type="button" data-command="brief">Brief me</button>
+            <button type="button" data-command="system">System status</button>
+            <button type="button" data-command="focus">Start focus</button>
+            <button type="button" data-command="agents">Agent activity</button>
+          </div>
+        </div>
+        <div class="console-output">
+          <div class="console-orb"><i></i><b>J</b></div>
+          <div class="console-transcript">
+            <span>DIRECTIVE RECEIVED / <b id="command-code">BRIEF</b></span>
+            <p id="command-response">Good morning, sir. Colombo is 27 degrees with light rain. Your first meeting begins at 9:30, and two pull requests await review.</p>
+            <div class="waveform" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="presence-story" id="presence">
+      <div class="presence-sticky">
+        <div class="presence-visual" aria-hidden="true">
+          <div class="presence-radar"><i></i><i></i><i></i><b>J</b></div>
+          <div class="presence-time" id="presence-time">07:42</div>
+          <div class="presence-data data-weather"><small>WEATHER</small><b id="presence-weather">27° / RAIN</b></div>
+          <div class="presence-data data-event"><small>NEXT EVENT</small><b id="presence-event">STAND-UP / 09:30</b></div>
+          <div class="presence-data data-mode"><small>ACTIVE MODE</small><b id="presence-mode">MORNING BRIEF</b></div>
+          <div class="presence-caption"><span id="presence-index">01 / 04</span><b id="presence-title">ARRIVAL</b></div>
+        </div>
+        <div class="presence-copy">
+          <div class="section-kicker">One day. Quietly orchestrated.</div>
+          <h2>A presence that moves with you.</h2>
+          <p>JARVIS does not compete for your attention. It appears at the moments where context is useful, then recedes.</p>
+          <div class="presence-steps">
+            <article class="active" data-scene="arrival" data-index="01 / 04" data-title="ARRIVAL" data-time="07:42" data-weather="27° / RAIN" data-event="STAND-UP / 09:30" data-mode="MORNING BRIEF">
+              <span>Morning</span><h3>Your day, already assembled.</h3><p>Unlock to weather, the next meeting, battery state and work that needs review—spoken in one concise briefing.</p>
+            </article>
+            <article data-scene="focus" data-index="02 / 04" data-title="FOCUS" data-time="10:16" data-weather="FOCUS / 45 MIN" data-event="NOTIFICATIONS / QUIET" data-mode="DEEP WORK">
+              <span>Focus</span><h3>The room goes quiet.</h3><p>A single command silences distractions, prepares your work environment and keeps the countdown visible without demanding attention.</p>
+            </article>
+            <article data-scene="handoff" data-index="03 / 04" data-title="HANDOFF" data-time="14:08" data-weather="CODEX / COMPLETE" data-event="CLAUDE / INPUT NEEDED" data-mode="AGENT WATCH">
+              <span>Build</span><h3>Your agents find you.</h3><p>Step away from the terminal. JARVIS announces completion, errors and permission requests with meaningful, rate-limited voice cues.</p>
+            </article>
+            <article data-scene="depart" data-index="04 / 04" data-title="DEPARTURE" data-time="18:32" data-weather="TOMORROW / PREPARED" data-event="BRIEFING / ICLOUD" data-mode="EVENING DEBRIEF">
+              <span>Depart</span><h3>Tomorrow leaves with you.</h3><p>At the end of the day, a spoken debrief closes the loop and an optional briefing is prepared for your iPhone or car.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="capability-grid section-tight">
+      <article class="capability feature-wide reveal">
+        <div class="cap-index">BRIEFING / 01</div>
+        <div>
+          <h3>Start informed.</h3>
+          <p>Weather, next meeting, GitHub reviews, battery and the signals that matter—spoken in one clean morning briefing.</p>
+          <div class="terminal-card" aria-hidden="true">
+            <div><span>07:42</span><b>Good morning, sir.</b></div>
+            <p>Colombo is 27 degrees with light rain. Your team stand-up begins at 9:30. Battery is at 84 percent. Two pull requests await review.</p>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </article>
+
+      <article class="capability reveal">
+        <div class="cap-index">ASSIST / 02</div>
+        <h3>Ask naturally.</h3>
+        <p>Open the command bar from anywhere. Time, weather, focus, meetings, apps and Shortcuts are handled locally; broader questions can pass to your own Claude Code.</p>
+        <div class="ask-card"><span>⌃⌥⌘ Space</span><b>Ask JARVIS…</b><i></i></div>
+      </article>
+
+      <article class="capability reveal">
+        <div class="cap-index">AGENTS / 03</div>
+        <h3>Hear your agents.</h3>
+        <p>Claude Code and Codex acknowledge prompts, announce completion, surface errors and tell you when they need permission or input.</p>
+        <div class="agent-links"><span>CLAUDE <i>LINKED</i></span><span>CODEX <i>LINKED</i></span></div>
+      </article>
+
+      <article class="capability reveal">
+        <div class="cap-index">ROUTINES / 04</div>
+        <h3>Move through the day.</h3>
+        <p>Focus sessions, meeting joins, evening debriefs, low-battery warnings, wellbeing reminders and a briefing prepared for your iPhone or car.</p>
+        <div class="routine-line"><span>09:30</span><b>Team stand-up</b><i>Ready to join</i></div>
+      </article>
+
+      <article class="capability reveal">
+        <div class="cap-index">SYSTEM / 05</div>
+        <h3>Know your Mac.</h3>
+        <p>Power, storage, thermal pressure, audio devices, displays and network changes become useful signals instead of silent surprises.</p>
+        <div class="gauges"><i style="--p:84%"><b>84</b></i><i style="--p:62%"><b>62</b></i><i style="--p:37%"><b>37</b></i></div>
+      </article>
+    </section>
+
+    <section class="visual-section section" id="interface">
+      <div class="section-kicker">A system you can see</div>
+      <div class="visual-heading">
+        <h2>Holographic when you want it.<br>Invisible when you don’t.</h2>
+        <p>Seven original display styles and five colours shape the dashboard, lock-screen wallpaper and screen saver. Every animation reacts to the voice.</p>
+      </div>
+
+      <div class="screen-stage reveal">
+        <div class="window-chrome"><i></i><i></i><i></i><span>JARVIS / LOCK-SCREEN SYSTEM</span><b>LIVE RENDER</b></div>
+        <img src="assets/wallpaper.png" alt="JARVIS lock-screen wallpaper with a cyan reactor, weather and meeting status">
+        <div class="screen-caption"><span>Core display · Cyan</span><span>Weather + next meeting · refreshed every 30 minutes</span></div>
+      </div>
+
+      <div class="style-selector" role="tablist" aria-label="Display style examples">
+        <button class="active" data-style="core" type="button"><i class="mini-core"></i><span>Core</span></button>
+        <button data-style="globe" type="button"><i class="mini-globe"></i><span>Hologlobe</span></button>
+        <button data-style="ring" type="button"><i class="mini-ring"></i><span>Holo Ring</span></button>
+        <button data-style="orb" type="button"><i class="mini-orb"></i><span>Orb</span></button>
+        <button data-style="spectrum" type="button"><i class="mini-spectrum"></i><span>Spectrum</span></button>
+        <button data-style="pulse" type="button"><i class="mini-pulse"></i><span>Pulse</span></button>
+        <button data-style="image" type="button"><i class="mini-image"></i><span>Your Image</span></button>
+      </div>
+    </section>
+
+    <section class="dashboard-story section">
+      <div class="dashboard-copy reveal">
+        <div class="section-kicker">Mission control</div>
+        <h2>One glance. Every system.</h2>
+        <p>The full-screen dashboard spans every connected monitor: system health, power, storage, connections, weather, calendar, GitHub and assistant activity.</p>
+        <ul>
+          <li><span>⌃⌥⌘H</span> Open dashboard</li>
+          <li><span>⌃⌥⌘B</span> Morning briefing</li>
+          <li><span>⌃⌥⌘M</span> Join next meeting</li>
+        </ul>
+      </div>
+      <div class="dashboard-orbit reveal" aria-hidden="true">
+        <div class="dash-center"><b>J</b><small>ALL SYSTEMS</small><span>ONLINE</span></div>
+        <div class="dash-satellite s1"><small>POWER</small><b>84%</b></div>
+        <div class="dash-satellite s2"><small>STORAGE</small><b>62%</b></div>
+        <div class="dash-satellite s3"><small>THERMAL</small><b>NOMINAL</b></div>
+        <div class="dash-satellite s4"><small>AGENTS</small><b>2 LINKED</b></div>
+      </div>
+    </section>
+
+    <section class="architecture section" id="architecture" aria-labelledby="architecture-title">
+      <div class="architecture-head">
+        <div><div class="section-kicker">Inside the intelligence</div><h2 id="architecture-title">Powerful because it stays close.</h2></div>
+        <p>No cloud control plane sits between you and the voice. JARVIS links native Mac events, local speech and the tools you already trust.</p>
+      </div>
+      <div class="constellation reveal" aria-label="Diagram of JARVIS local architecture">
+        <svg viewBox="0 0 1000 520" role="presentation" aria-hidden="true">
+          <defs><linearGradient id="signal" x1="0" x2="1"><stop stop-color="#42d8ff" stop-opacity="0"/><stop offset=".5" stop-color="#42d8ff"/><stop offset="1" stop-color="#42d8ff" stop-opacity="0"/></linearGradient></defs>
+          <path d="M500 260 C390 170 310 125 170 105 M500 260 C360 260 275 260 130 260 M500 260 C390 355 300 405 165 420 M500 260 C620 170 700 125 835 105 M500 260 C650 260 735 260 875 260 M500 260 C620 350 710 405 840 420"/>
+        </svg>
+        <div class="node node-core"><b>J</b><span>JARVIS CORE</span><small>LOCAL ORCHESTRATION</small></div>
+        <div class="node n1"><b>⌁</b><span>MAC EVENTS</span><small>POWER · DISPLAY · NETWORK</small></div>
+        <div class="node n2"><b>◫</b><span>CALENDAR</span><small>MEETINGS · REMINDERS</small></div>
+        <div class="node n3"><b>⌘</b><span>SHORTCUTS</span><small>ACTIONS · ROUTINES</small></div>
+        <div class="node n4"><b>◉</b><span>KOKORO</span><small>OFFLINE VOICE</small></div>
+        <div class="node n5"><b>CL</b><span>CLAUDE CODE</span><small>TRUSTED HOOKS</small></div>
+        <div class="node n6"><b>CX</b><span>CODEX</span><small>TRUSTED HOOKS</small></div>
+        <div class="signal-pulse p1"></div><div class="signal-pulse p2"></div><div class="signal-pulse p3"></div>
+      </div>
+    </section>
+
+    <section class="privacy section" id="privacy">
+      <div class="privacy-emblem reveal"><span></span><b>PRIVATE<br>BY DESIGN</b></div>
+      <div class="privacy-copy">
+        <div class="section-kicker">Your intelligence. Your machine.</div>
+        <h2>JARVIS does not listen.</h2>
+        <p>There is no wake word, no microphone stream and no hidden recording. Speech synthesis runs on your Mac. Settings stay on your Mac. The app only speaks when macOS events, shortcuts or trusted assistant hooks ask it to.</p>
+        <div class="privacy-list">
+          <div><b>Microphone</b><span>Never requested</span></div>
+          <div><b>Voice generation</b><span>Offline Kokoro model</span></div>
+          <div><b>Accounts</b><span>None required</span></div>
+          <div><b>Telemetry</b><span>None</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="install section" id="install">
+      <div class="section-kicker">Deployment sequence</div>
+      <h2>Online in three moves.</h2>
+      <div class="install-steps">
+        <article><span>01</span><div><h3>Download</h3><p>Get the latest DMG from GitHub Releases.</p></div></article>
+        <article><span>02</span><div><h3>Drag to Applications</h3><p>Open the image and move JARVIS into Applications.</p></div></article>
+        <article><span>03</span><div><h3>Complete welcome</h3><p>Choose your voice, connect assistant hooks and set preferences.</p></div></article>
+      </div>
+      <div class="download-panel reveal">
+        <div>
+          <span class="download-icon">J</span>
+          <div><h3>J.A.R.V.I.S. 3.5.1</h3><p>Apple silicon · macOS 14 or newer · 371 MB</p></div>
+        </div>
+        <a class="button primary" href="https://github.com/ShaneDushyantha/jarvis-mac/releases/latest/download/JARVIS-3.5.1.dmg">Download DMG</a>
+        <small>Locally signed hobby project. On first launch, macOS may ask you to allow it in Privacy &amp; Security.</small>
+      </div>
+    </section>
+
+    <section class="faq section">
+      <div class="section-kicker">System queries</div>
+      <h2>Before you install.</h2>
+      <div class="faq-list">
+        <details><summary>Does JARVIS use my microphone?</summary><p>No. This product deliberately has no microphone listener or wake word. It reacts to keyboard shortcuts, Mac events and assistant hooks.</p></details>
+        <details><summary>Does the voice need the internet?</summary><p>No. The Kokoro voice engine and its selected voices are bundled inside the application and run locally.</p></details>
+        <details><summary>Does it replace ChatGPT Voice?</summary><p>No. JARVIS provides Mac announcements and lifecycle sounds for Claude Code and Codex. Ordinary ChatGPT conversations and ChatGPT Voice do not expose equivalent local hooks.</p></details>
+        <details><summary>Why might macOS show a security warning?</summary><p>This is a free personal project without a paid Apple Developer notarisation. If Gatekeeper blocks first launch, open System Settings → Privacy &amp; Security and choose Open Anyway.</p></details>
+        <details><summary>Is this an official Marvel or Iron Man product?</summary><p>No. It is an unofficial, noncommercial fan project with original interface artwork. It is not affiliated with or endorsed by Marvel, Disney or Paul Bettany.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta section">
+      <div class="final-reactor"><i></i><b>J</b></div>
+      <div><span>Awaiting deployment</span><h2>Your systems are ready, sir.</h2><p>Bring a quieter, more useful presence to your Mac.</p></div>
+      <a class="button primary" href="https://github.com/ShaneDushyantha/jarvis-mac/releases/latest/download/JARVIS-3.5.1.dmg">Download JARVIS</a>
+    </section>
+  </main>
+
+  <aside class="telemetry-rail" aria-hidden="true">
+    <span>JRV / 3.5</span><i></i><b id="section-readout">CORE</b><i></i><span id="clock-readout">00:00:00</span>
+  </aside>
+
+  <footer>
+    <div class="brand footer-brand"><span class="brand-mark"><i></i><b></b></span><span>J.A.R.V.I.S.</span></div>
+    <p>Developed by <strong>Shane D.</strong> · Free, unofficial, noncommercial fan project.</p>
+    <div><a href="https://github.com/ShaneDushyantha/jarvis-mac">GitHub</a><a href="#privacy">Privacy</a><a href="#install">Install</a></div>
+    <small>Not affiliated with, sponsored by or endorsed by Marvel, Disney or Paul Bettany. JARVIS-inspired sound pack by FlynnCruse, CC BY-NC 4.0. Kokoro voice model, Apache 2.0.</small>
+  </footer>
+
+  <audio id="jarvis-audio" preload="none" src="assets/voice.m4a"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

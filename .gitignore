@@ -1,0 +1,10 @@
+# Generated (see AGENTS.md)
+build/
+dist/
+.cache/
+.wrangler/
+# Reference only, kept locally
+archive/
+# Kokoro model files: too large for git, see README "Building from a fresh clone"
+assets/voices/
+.DS_Store
