@@ -70,6 +70,12 @@ button { font: inherit; }
 .brand-mark::after { inset: 9px; background: var(--cyan); box-shadow: 0 0 13px var(--cyan); border: 0; }
 .brand-mark i, .brand-mark b { position: absolute; width: 36px; height: 1px; background: rgba(66,216,255,.4); }
 .brand-mark b { transform: rotate(90deg); }
+.brand-text { display: inline-flex; flex-direction: column; gap: 6px; }
+.brand-name { line-height: 1; }
+.brand-credit { display: inline-flex; align-items: center; gap: 7px; font: 500 9.5px/1 var(--font-display); letter-spacing: .26em; text-transform: uppercase; color: #6f8fa0; white-space: nowrap; }
+.brand-credit-line { width: 14px; height: 1px; background: linear-gradient(90deg, transparent, var(--cyan)); box-shadow: 0 0 6px var(--cyan); }
+.brand-credit strong { font-weight: 600; color: var(--amber); text-shadow: 0 0 10px rgba(255,192,74,.45); letter-spacing: .22em; }
+.brand:hover .brand-credit strong { text-shadow: 0 0 14px rgba(255,192,74,.8); }
 
 nav { display: flex; align-items: center; gap: 36px; }
 nav a { color: #8ea8b7; font-size: 14px; transition: color .2s; }
