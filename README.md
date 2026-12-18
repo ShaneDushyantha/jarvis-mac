@@ -4,7 +4,7 @@
 
 A personal JARVIS-style companion for one Mac. It greets you when you unlock, tells you the time, date and battery on request, warns about low battery, and plays curated J.A.R.V.I.S. clips while Claude Code or Codex work for you. Everything runs offline. It never uses the microphone.
 
-This folder is the canonical source. Start here when continuing the work with any AI assistant, and read `AGENTS.md` first.
+**JARVIS is a community project and contributions are welcome.** See [Contributing](#contributing). Working with an AI assistant? Have it read `AGENTS.md` first.
 
 ## Current release
 
@@ -27,10 +27,7 @@ This folder is the canonical source. Start here when continuing the work with an
 
 ## Building from a fresh clone
 
-The Kokoro voice model is too large for git (GitHub's limit is 100 MB per file), so `assets/voices/` is not in the repository. Before the first build, download both files into `assets/voices/`:
-
-- `kokoro-v1.0.onnx` (325,532,387 bytes): https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
-- `voices-v1.0.bin` (28,214,398 bytes): https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+The Kokoro voice model is too large for git (GitHub's limit is 100 MB per file), so `assets/voices/` is not in the repository. Run `bash scripts/get-voice-model.sh` once to download and checksum it, then build with `Build JARVIS.command`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full setup.
 
 `build/`, `dist/`, `.cache/` and `archive/` are not in git either. Installers are attached to GitHub Releases.
 
@@ -122,13 +119,35 @@ Session start 8 · Acknowledge 10 · Spam 7 · Complete 10 · Error 8 · API err
 - `src/voice/`: Kokoro server script, pinned requirements, voice-trim build step
 - `src/Info.plist`: bundle metadata
 - `assets/sounds/`: the 72 original clips + licence (never modified)
-- `assets/voices/`: Kokoro model and voices (source copies)
+- `assets/voices/`: Kokoro model and voices (not in git; `scripts/get-voice-model.sh` downloads them)
 - `packaging/`: app icon set, DMG background
 - `Build JARVIS.command`: one-click build
 - `docs/`: architecture, build, operations, handoff
+- `scripts/`: helper scripts
+- `.github/`: issue forms, pull request checklist, build check
 - `site/`: editable website HTML, CSS, JavaScript and build script
 - `build/site/dist/`: Cloudflare Pages deployment output (generated)
 - `archive/`: the 2.0.2 sources, kept for reference
 - `build/`, `dist/`, `.cache/`: generated
 
 Sound pack: J.A.R.V.I.S.-inspired fan pack by FlynnCruse, CC BY-NC 4.0. Not affiliated with Marvel, Disney or Paul Bettany. Voice model: Kokoro (Apache 2.0).
+
+## Community
+
+- **Questions, ideas and setups:** [GitHub Discussions](https://github.com/ShaneDushyantha/jarvis-mac/discussions)
+- **Bugs and feature requests:** [Issues](https://github.com/ShaneDushyantha/jarvis-mac/issues/new/choose)
+- **Security problems:** report privately, see [SECURITY.md](SECURITY.md)
+
+Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Contributing
+
+Code, testing, docs, design and ideas are all welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to set up, the rules JARVIS never breaks, and how to open a pull request. Good places to start are issues labelled [`good first issue`](https://github.com/ShaneDushyantha/jarvis-mac/labels/good%20first%20issue).
+
+## Licence
+
+- **Code:** GPL-3.0, see [LICENSE](LICENSE). Copyright © 2026 Shane D. and contributors.
+- **Sound clips** (`assets/sounds/`): by FlynnCruse, CC BY-NC 4.0, non-commercial only.
+- **Voice model:** Kokoro, Apache 2.0.
+
+JARVIS for Mac is an unofficial fan project, not affiliated with or endorsed by Marvel, Disney or Paul Bettany.
