@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/ShaneDushyantha/jarvis-mac/discussions/categories/q-a
+    about: Questions about installing or using JARVIS
+  - name: Share an idea
+    url: https://github.com/ShaneDushyantha/jarvis-mac/discussions/categories/ideas
+    about: Discuss new ideas with the community before opening a feature request
