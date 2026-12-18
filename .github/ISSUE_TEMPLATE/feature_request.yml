@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest something new for JARVIS
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bigger ideas are best discussed first in [Discussions → Ideas](https://github.com/ShaneDushyantha/jarvis-mac/discussions/categories/ideas).
+        JARVIS never uses the microphone, stays free and offline, and installs without Terminal or admin passwords. Ideas need to fit those rules.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like JARVIS to do?
+      description: Describe the problem or moment where this would help.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How might it work?
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to help build this

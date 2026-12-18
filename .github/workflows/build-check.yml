@@ -1,0 +1,39 @@
+name: Build check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    name: Compile app and screen saver
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swift version
+        run: xcrun swiftc --version
+      - name: Compile app
+        run: |
+          SDK="$(xcrun --show-sdk-path --sdk macosx)"
+          xcrun swiftc -swift-version 5 -target arm64-apple-macos14.0 -sdk "$SDK" \
+            -o "$RUNNER_TEMP/JARVIS" src/app/*.swift
+      - name: Compile screen saver
+        run: |
+          SDK="$(xcrun --show-sdk-path --sdk macosx)"
+          xcrun swiftc -swift-version 5 -target arm64-apple-macos14.0 -sdk "$SDK" \
+            -module-name JARVISSaver -emit-library -o "$RUNNER_TEMP/JARVISSaver" \
+            src/saver/JARVISSaver.swift -framework ScreenSaver -framework IOKit
+      - name: Check plists and the clip count
+        run: |
+          plutil -lint src/Info.plist src/saver/Info.plist
+          n=$(find assets/sounds -name '*.wav' | wc -l | tr -d ' ')
+          echo "clips: $n"; test "$n" -eq 72
+      - name: No microphone access
+        run: |
+          if grep -rnE 'AVAudioRecorder|NSMicrophoneUsageDescription|requestRecordPermission|AVCaptureDevice|\.inputNode\b' src/; then
+            echo "::error::Microphone access isn't allowed in JARVIS (see AGENTS.md)."; exit 1
+          fi
